@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FullSizeIMG",
+  "version": "1.0",
+  "description": "Muestra grande la imagen del panel de vista previa de Google Imágenes.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.google.com/search*",
+        "*://www.google.com.ar/search*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
